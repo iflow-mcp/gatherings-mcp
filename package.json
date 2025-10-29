@@ -1,12 +1,12 @@
 {
-  "name": "gatherings-server",
+  "name": "@iflow-mcp/gatherings-mcp",
   "version": "0.1.0",
   "description": "A Model Context Protocol server for keeping track of expenses in friends gatherings",
   "license": "Apache-2.0",
-  "private": true,
+
   "type": "module",
   "bin": {
-    "gatherings-server": "./build/index.js"
+    "gatherings-mcp": "./build/index.js"
   },
   "files": [
     "build"
